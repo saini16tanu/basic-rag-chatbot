@@ -1,0 +1,6 @@
+langchain-community
+langchain-core
+pypdf
+chromadb
+sentence-transformers
+langchain-google-genai
