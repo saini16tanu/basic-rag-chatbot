@@ -1,5 +1,4 @@
-# Basic RAG Chatbot (CedarWave Employee Rulebook)
-
+# Basic RAG Chatbot 
 This project reads a PDF (the CedarWave Technologies Employee Rulebook), cuts it into small chunks,
 saves them in a Chroma vector database, and finds the best chunks for your question.
 Then Gemini writes a short answer in simple words, using only those chunks.
